@@ -21,6 +21,9 @@ Instead of manually checking every email, the workflow uses AI to understand the
 ↓
 **Category / Action**
 
+
+https://loom.com/i/8cd331ee2d30457d9157185fe5269e8c?workflows_screenshot=true
+
 ## 🤖 Example Categories
 
 The classifier can be configured for different business requirements, such as:
